@@ -512,21 +512,33 @@
 
 # he second-largest distinct element without sort()
 
-nums = [10, 5, 20, 8, 15]
+# nums = [10, 5, 20, 8, 15]
 
-first = second = float('-inf')
+# first = second = float('-inf')
 
-for n in nums:
-    if n > first:
-        second = first
-        first = n
+# for n in nums:
+#     if n > first:
+#         second = first
+#         first = n
 
-    elif first > n > second:
-        second = n
+#     elif first > n > second:
+#         second = n
 
-if second == float('-inf'):
-    print("No second-largest element")
+# if second == float('-inf'):
+#     print("No second-largest element")
 
-else:
-    print(second)
-    
+# else:
+#     print(second)
+
+# the digital root of a number
+n = 9875
+
+while n >= 10:
+    total = 0
+
+    while n > 0:
+        total += n % 10
+        n //= 10
+
+
+
