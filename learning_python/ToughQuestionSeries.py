@@ -531,16 +531,22 @@
 #     print(second)
 
 # the digital root of a number
-n = 9875
+# n = 9875
 
-while n >= 10:
-    total = 0
+# while n >= 10:
+#     total = 0
 
-    while n > 0:
-        total += n % 10
-        n //= 10
+#     while n > 0:
+#         total += n % 10
+#         n //= 10
 
-n = total
-print(n)
+# n = total
+# print(n)
 
+# decimal to binary without using bin()
 
+n = 25
+binary = ""
+
+while n > 0:
+    
