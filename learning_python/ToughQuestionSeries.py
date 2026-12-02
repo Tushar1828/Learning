@@ -540,5 +540,7 @@ while n >= 10:
         total += n % 10
         n //= 10
 
+n = total
+print(n)
 
 
