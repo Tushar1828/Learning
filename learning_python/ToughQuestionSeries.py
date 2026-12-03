@@ -560,3 +560,7 @@ s = "Py@th0n#123!"
 result = ""
 
 for ch in s:
+      if ch.isalpha():
+        result += ch
+
+print(result)
