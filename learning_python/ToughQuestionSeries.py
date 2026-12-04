@@ -556,11 +556,21 @@
 
 # Remove all characters except alphabets
 
-s = "Py@th0n#123!"
-result = ""
+# s = "Py@th0n#123!"
+# result = ""
 
-for ch in s:
-      if ch.isalpha():
-        result += ch
+# for ch in s:
+#       if ch.isalpha():
+#         result += ch
 
-print(result)
+# print(result)
+
+# the minimum and maximum without using min() or max()
+
+arr = [12, 5, 28, 3, 19]
+
+small = large = arr[0]
+
+for num in arr:
+    if num < small:
+        small = num
