@@ -567,15 +567,22 @@
 
 # the minimum and maximum without using min() or max()
 
-arr = [12, 5, 28, 3, 19]
+# arr = [12, 5, 28, 3, 19]
 
-small = large = arr[0]
+# small = large = arr[0]
 
-for num in arr:
-    if num < small:
-        small = num
+# for num in arr:
+#     if num < small:
+#         small = num
 
-    if num > large:
-        large = num
+#     if num > large:
+#         large = num
 
-print(small, large)
+# print(small, large)
+
+# a string contains only digits without using isdigit()
+
+s = "123456"
+valid = True
+
+for ch in s:
