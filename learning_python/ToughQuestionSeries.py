@@ -574,3 +574,8 @@ small = large = arr[0]
 for num in arr:
     if num < small:
         small = num
+
+    if num > large:
+        large = num
+
+print(small, large)
