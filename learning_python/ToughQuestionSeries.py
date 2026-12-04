@@ -586,3 +586,8 @@ s = "123456"
 valid = True
 
 for ch in s:
+     if ch < '0' or ch > '9':
+        valid = False
+        break
+
+print(valid)
