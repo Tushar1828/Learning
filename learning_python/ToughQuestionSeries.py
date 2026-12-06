@@ -582,12 +582,16 @@
 
 # a string contains only digits without using isdigit()
 
-s = "123456"
-valid = True
+# s = "123456"
+# valid = True
 
-for ch in s:
-     if ch < '0' or ch > '9':
-        valid = False
-        break
+# for ch in s:
+#      if ch < '0' or ch > '9':
+#         valid = False
+#         break
 
-print(valid)
+# print(valid)
+
+# whether two numbers are amicable numbers
+def divisor_sum(n):
+    total = 0
