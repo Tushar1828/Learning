@@ -601,3 +601,9 @@ def divisor_sum(n):
             total += i
 
         return total
+a, b = 220, 284
+
+if divisor_sum(a) == b and divisor_sum(b) == a:
+    print("Amicable numbers")
+else:
+    print("Not amicable")
