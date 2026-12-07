@@ -593,17 +593,17 @@
 # print(valid)
 
 # whether two numbers are amicable numbers
-def divisor_sum(n):
-    total = 0
+# def divisor_sum(n):
+#     total = 0
 
-    for i in range(1, n):
-        if n % i == 0:
-            total += i
+#     for i in range(1, n):
+#         if n % i == 0:
+#             total += i
 
-        return total
-a, b = 220, 284
+#         return total
+# a, b = 220, 284
 
-if divisor_sum(a) == b and divisor_sum(b) == a:
-    print("Amicable numbers")
-else:
-    print("Not amicable")
+# if divisor_sum(a) == b and divisor_sum(b) == a:
+#     print("Amicable numbers")
+# else:
+#     print("Not amicable")
