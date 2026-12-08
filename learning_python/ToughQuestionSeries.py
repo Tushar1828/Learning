@@ -607,3 +607,9 @@
 #     print("Amicable numbers")
 # else:
 #     print("Not amicable")
+
+# Flatten a nested list (one level)
+
+arr = [[1, 2], [3, 4], [5, 6]]
+
+result = []
