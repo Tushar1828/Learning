@@ -610,12 +610,19 @@
 
 # Flatten a nested list (one level)
 
-arr = [[1, 2], [3, 4], [5, 6]]
+# arr = [[1, 2], [3, 4], [5, 6]]
+
+# result = []
+
+# for sublist in arr:
+#     for num in sublist:
+#         result.append(num)
+
+# print(result)
+
+# the intersection of two lists while preserving duplicates
+
+a = [1, 2, 2, 3, 4]
+b = [2, 2, 4, 5]
 
 result = []
-
-for sublist in arr:
-    for num in sublist:
-        result.append(num)
-
-print(result)
