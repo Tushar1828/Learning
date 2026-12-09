@@ -639,3 +639,8 @@
 arr = [1, 1, 0, 1, 1, 1]
 
 count = maximum = 0
+
+for num in arr:
+    if num == 1:
+        count += 1
+        maximum = max(maximum, count)
