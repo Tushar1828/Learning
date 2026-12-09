@@ -622,14 +622,20 @@
 
 # the intersection of two lists while preserving duplicates
 
-a = [1, 2, 2, 3, 4]
-b = [2, 2, 4, 5]
+# a = [1, 2, 2, 3, 4]
+# b = [2, 2, 4, 5]
 
-result = []
+# result = []
 
-for num in a:
-    if num in b:
-        result.append(num)
-        b.remove(num)
+# for num in a:
+#     if num in b:
+#         result.append(num)
+#         b.remove(num)
 
-print(result)
+# print(result)
+
+# the maximum consecutive ones
+
+arr = [1, 1, 0, 1, 1, 1]
+
+count = maximum = 0
