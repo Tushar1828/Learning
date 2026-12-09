@@ -644,3 +644,7 @@ for num in arr:
     if num == 1:
         count += 1
         maximum = max(maximum, count)
+    else:
+        count = 0
+
+print(maximum)
