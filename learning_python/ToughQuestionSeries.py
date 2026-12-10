@@ -651,9 +651,15 @@
 
 # Fibonacci series using iteration
 
-n = 8
-a, b = 0, 1
+# n = 8
+# a, b = 0, 1
 
-for i in range(n):
-    print(a, end=" ")
-    a, b = b, a + b
+# for i in range(n):
+#     print(a, end=" ")
+#     a, b = b, a + b
+
+# the largest number without using max()
+
+arr = [12, 45, 7, 89, 34]
+
+largest = arr[0]
