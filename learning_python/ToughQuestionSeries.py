@@ -636,15 +636,22 @@
 
 # the maximum consecutive ones
 
-arr = [1, 1, 0, 1, 1, 1]
+# arr = [1, 1, 0, 1, 1, 1]
 
-count = maximum = 0
+# count = maximum = 0
 
-for num in arr:
-    if num == 1:
-        count += 1
-        maximum = max(maximum, count)
-    else:
-        count = 0
+# for num in arr:
+#     if num == 1:
+#         count += 1
+#         maximum = max(maximum, count)
+#     else:
+#         count = 0
 
-print(maximum)
+# print(maximum)
+
+# Fibonacci series using iteration
+
+n = 8
+a, b = 0, 1
+
+for i in range(n):
