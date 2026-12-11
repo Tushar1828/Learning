@@ -679,3 +679,8 @@ employees = [
 result = sorted(
     employees,
     key=lambda x: x["salary"],
+      reverse=True
+)
+
+for emp in result:
+    print(emp)
