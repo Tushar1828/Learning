@@ -676,3 +676,6 @@ employees = [
     {"name": "Neha", "salary": 50000},
     {"name": "Rahul", "salary": 40000}
 ]
+result = sorted(
+    employees,
+    key=lambda x: x["salary"],
