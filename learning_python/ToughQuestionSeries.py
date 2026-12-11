@@ -660,12 +660,19 @@
 
 # the largest number without using max()
 
-arr = [12, 45, 7, 89, 34]
+# arr = [12, 45, 7, 89, 34]
 
-largest = arr[0]
+# largest = arr[0]
 
-for num in arr:
-    if num > largest:
-        largest = num
+# for num in arr:
+#     if num > largest:
+#         largest = num
 
-print(largest)
+# print(largest)
+
+# Sort employees by salary in descending order
+employees = [
+    {"name": "Amit", "salary": 30000},
+    {"name": "Neha", "salary": 50000},
+    {"name": "Rahul", "salary": 40000}
+]
