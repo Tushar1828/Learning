@@ -671,16 +671,20 @@
 # print(largest)
 
 # Sort employees by salary in descending order
-employees = [
-    {"name": "Amit", "salary": 30000},
-    {"name": "Neha", "salary": 50000},
-    {"name": "Rahul", "salary": 40000}
-]
-result = sorted(
-    employees,
-    key=lambda x: x["salary"],
-      reverse=True
-)
+# employees = [
+#     {"name": "Amit", "salary": 30000},
+#     {"name": "Neha", "salary": 50000},
+#     {"name": "Rahul", "salary": 40000}
+# ]
+# result = sorted(
+#     employees,
+#     key=lambda x: x["salary"],
+#       reverse=True
+# )
 
-for emp in result:
-    print(emp)
+# for emp in result:
+#     print(emp)
+# the sum of digits using recursion
+
+def digit_sum(n):
+    if n == 0:
