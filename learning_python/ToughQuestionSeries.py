@@ -695,8 +695,14 @@
 
 # Sort a list of tuples by second element
 
-data = [("Amit", 80), ("Neha", 95), ("Rahul", 70)]
+# data = [("Amit", 80), ("Neha", 95), ("Rahul", 70)]
 
-result = sorted(data, key=lambda x: x[1])
+# result = sorted(data, key=lambda x: x[1])
 
-print(result)
+# print(result)
+
+# the sum of two numbers using lambda
+
+add = lambda a, b: a + b
+
+print(add(10, 20))
