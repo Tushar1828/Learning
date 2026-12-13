@@ -686,9 +686,14 @@
 #     print(emp)
 # the sum of digits using recursion
 
-def digit_sum(n):
-    if n == 0:
-         return 0
-    return n % 50 + digit_sum(n // 10)
+# def digit_sum(n):
+#     if n == 0:
+#          return 0
+#     return n % 50 + digit_sum(n // 10)
 
-print(digit_sum(12345))
+# print(digit_sum(12345))
+
+# Sort a list of tuples by second element
+
+data = [("Amit", 80), ("Neha", 95), ("Rahul", 70)]
+
