@@ -697,3 +697,6 @@
 
 data = [("Amit", 80), ("Neha", 95), ("Rahul", 70)]
 
+result = sorted(data, key=lambda x: x[1])
+
+print(result)
